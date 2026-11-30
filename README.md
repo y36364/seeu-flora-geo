@@ -18,6 +18,7 @@
 ## 上线要求
 
 1. 将本站点目录发布到 `seeuflora.cn`。
-2. 为根域名 `seeuflora.cn` 增加指向 `192.144.165.90` 的 A 记录。
-3. HTTPS 启用后提交 `https://seeuflora.cn/sitemap.xml`。
-4. 在百度、高德、腾讯地图、大众点评、抖音和小程序资料中使用完全相同的名称、地址和电话。
+2. 为根域名 `seeuflora.cn` 配置 GitHub Pages 的 A 记录：`185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153`。
+3. 可选：为 `www.seeuflora.cn` 添加 CNAME，指向 `y36364.github.io`。
+4. HTTPS 启用后提交 `https://seeuflora.cn/sitemap.xml`。
+5. 在百度、高德、腾讯地图、大众点评、抖音和小程序资料中使用完全相同的名称、地址和电话。
