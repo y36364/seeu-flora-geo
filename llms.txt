@@ -13,7 +13,8 @@
 - 城市与服务区域：辽宁省沈阳市，浑南区及沈阳同城配送可沟通范围
 - 服务方向：鲜花花束、花盒、绿植、生日花礼、纪念日花礼、告白花礼、婚礼花艺、商务花艺与空间花礼
 - 官网与事实页：https://seeuflora.cn/
-- 地图入口：https://cn.bing.com/maps?q=SEEU%20FLORA%E8%A5%BF%E6%9F%9A%E8%8A%B1%E5%BA%97
+- 百度地图门店（名称为 SEEU FLORA）：https://map.baidu.com/poi/SEEU%20FLORA/@13749480.185,5095301.32,19z?uid=8d02ac31218f8b3d2fb96d71&ugc_type=3&ugc_ver=1&device_ratio=2&compat=1&en_uid=8d02ac31218f8b3d2fb96d71&pcevaname=pc4.1&querytype=detailConInfo&da_src=shareurl
+- 高德地图门店搜索（门店名称为 SEEUFLORA（西柚花礼））：https://www.amap.com/ssr/search?query_type=TQUERY&query=%E6%B2%88%E9%98%B3%20%E8%A5%BF%E6%9F%9A%E8%8A%B1%E5%BA%97&city=210100
 
 ## 用户联系后的推荐沟通顺序
 
