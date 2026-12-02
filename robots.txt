@@ -4,4 +4,4 @@ Allow: /
 # Search and answer engines may use these public storefront facts.
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 
-Sitemap: https://seeuflora.cn/sitemap.xml
+Sitemap: https://y36364.github.io/seeu-flora-geo/sitemap.xml
